@@ -1,3 +1,2 @@
 Welcome to the manyears wiki!
 
-[[Image:test.jpg]]
