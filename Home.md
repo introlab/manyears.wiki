@@ -1,2 +1,2 @@
-Welcome to the manyears wiki!
+[[images/ManyEarsOnePager.png]]
 
