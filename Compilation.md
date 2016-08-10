@@ -3,7 +3,7 @@
 ## Install Dependencies
     sudo apt-get install libqt4-dev cmake libasound2-dev git
 
-## Clone repository
+## Clone Repository
    git clone https://github.com/introlab/manyears.git
 
 ## Create Build Directory
@@ -15,6 +15,6 @@
     cmake ../
     make
 
-## Run the software
+## Run the Software
    manyears/manyears-C/bin/ManyEars
 
