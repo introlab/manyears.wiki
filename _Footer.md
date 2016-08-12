@@ -1,1 +1,1 @@
-[IntRoLab](https://introlab.3it.usherbrooke.ca)
+From [IntRoLab - Intelligent / Interactive / Integrated / Interdisciplinary Robot Lab](https://introlab.3it.usherbrooke.ca) 
